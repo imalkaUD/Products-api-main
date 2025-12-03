@@ -1,0 +1,145 @@
+{
+	"info": {
+		"_postman_id": "805956e0-e484-49da-8354-2a98f6749e8c",
+		"name": "Express Customers API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Create Customer",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"name": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{"key": "name", "value": "Imalka Udawaththa", "type": "text"},
+						{"key": "address", "value": "No 324/A Ra De Mel Road, Colombo", "type": "text"},
+						{"key": "email", "value": "imalkakawi2002@gmail.com", "type": "text"},
+						{"key": "dateOfBirth", "value": "1991.02.25", "type": "text"},
+						{"key": "gender", "value": "female", "type": "text"},
+						{"key": "age", "value": "28", "type": "text"},
+						{"key": "cardHolderName", "value": "A.D.L.Darmasiri", "type": "text"},
+						{"key": "cardNumber", "value": "102445217895", "type": "text"},
+						{"key": "expiryDate", "value": "12/2022", "type": "text"},
+						{"key": "cvv", "value": "246", "type": "text"},
+						{"key": "timeStamp", "value": "2022-12-31 23:59:59", "type": "text"}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/customers",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "customers"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Customer",
+			"request": {
+				"auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{token}}", "type": "string"}]},
+				"method": "PUT",
+				"header": [{"key": "Content-Type", "name": "Content-Type", "value": "application/x-www-form-urlencoded", "type": "text"}],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{"key": "id", "value": "1", "type": "text"},
+						{"key": "name", "value": "Imalka Udawaththa", "type": "text"},
+						{"key": "address", "value": "No 324/A Ra De Mel Road, Colombo", "type": "text"},
+						{"key": "email", "value": "imalkakawi2002@gmail.com", "type": "text"},
+						{"key": "dateOfBirth", "value": "1991.02.25", "type": "text"},
+						{"key": "gender", "value": "female", "type": "text"},
+						{"key": "age", "value": "28", "type": "text"},
+						{"key": "cardHolderName", "value": "A.D.L.Darmasiri", "type": "text"},
+						{"key": "cardNumber", "value": "102445217895", "type": "text"},
+						{"key": "expiryDate", "value": "12/2022", "type": "text"},
+						{"key": "cvv", "value": "246", "type": "text"},
+						{"key": "timeStamp", "value": "2022-12-31 23:59:59", "type": "text"}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/customers",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "customers"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Customer by ID",
+			"request": {
+				"auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{token}}", "type": "string"}]},
+				"method": "GET",
+				"header": [],
+				"body": {"mode": "raw", "raw": ""},
+				"url": {
+					"raw": "http://localhost:8080/api/customers/1",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "customers", "1"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List Customers",
+			"request": {
+				"auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{token}}", "type": "string"}]},
+				"method": "GET",
+				"header": [],
+				"body": {"mode": "raw", "raw": ""},
+				"url": {
+					"raw": "http://localhost:8080/api/customers",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "customers"]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Customer",
+			"request": {
+				"auth": {"type": "bearer", "bearer": [{"key": "token", "value": "{{token}}", "type": "string"}]},
+				"method": "DELETE",
+				"header": [],
+				"body": {"mode": "raw", "raw": ""},
+				"url": {
+					"raw": "http://localhost:8080/api/customers/delete/1",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "customers", "delete", "1"]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{"listen": "prerequest", "script": {"id": "51c31c8a-4fea-4550-b332-9f7688e26a29","type": "text/javascript","exec": [""]}},
+		{"listen": "test", "script": {"id": "14a66547-27fa-4147-b4cc-7da84ab1427e","type": "text/javascript","exec": [""]}}
+	]
+}
